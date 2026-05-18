@@ -1,0 +1,15 @@
+:root {font-family: Inter, system-ui, sans-serif; color: #20170f; background: linear-gradient(#f4e8d3,#d7c29d);}
+*{box-sizing:border-box} body{margin:0} .app{max-width:900px;margin:0 auto;padding:12px;display:flex;flex-direction:column;gap:12px}
+.top-panel{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:8px;background:#fff8e6;border-radius:16px;padding:10px;box-shadow:0 8px 18px #0002;align-items:center}
+h1{margin:0;font-size:1.3rem}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;background:#6b4c2f;padding:10px;border-radius:18px;box-shadow:inset 0 0 0 3px #0002}
+.cell{aspect-ratio:1;background:#b88f5b;border-radius:12px;display:flex;align-items:center;justify-content:center}
+.tool{width:92%;height:92%;border:0;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:1.5rem;animation:pop .25s}
+.tool small{font-size:.68rem}.tool-basic{background:#d8d8d8}.tool-mid{background:#9ec6ff}.tool-high{background:#f7d06b}.tool-legendary{background:#f9a4ff;box-shadow:0 0 16px #ff5ff5}
+.shop,.combat-zone{background:#fff7ea;border-radius:16px;padding:10px;box-shadow:0 8px 16px #0001}.buy,.start,.reset{border:0;border-radius:12px;padding:12px 14px;font-weight:700}
+.buy{width:100%;background:#ffbe3d}.bar{height:10px;background:#ddd;border-radius:999px;overflow:hidden}.bar>div{height:100%;background:#56b95f}
+.blocks{display:flex;gap:8px;align-items:end;overflow-x:auto;padding-bottom:6px}.block{min-width:78px;background:#7f7f87;color:#fff;border-radius:10px;padding:8px;text-align:center;transition:.2s;animation:shake .3s}.block.broken{opacity:.35;transform:scale(.9)}
+.chest{min-width:74px;text-align:center;font-size:2rem;filter:drop-shadow(0 4px 4px #0004)}.chest.open{animation:pop .5s}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.start{background:#4cd964}.reset{background:#ff8b8b}.status{margin:.5rem 0 0}
+@keyframes pop{from{transform:scale(.7)}to{transform:scale(1)}} @keyframes shake{0%,100%{transform:translateX(0)}50%{transform:translateX(1px)}}
+@media (max-width:640px){.top-panel{grid-template-columns:1fr 1fr;}.app{padding:8px}.buy,.start,.reset{min-height:48px}}
